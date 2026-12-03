@@ -30,21 +30,65 @@
             <p>Se necesita calcular el desplazamiento entre dos puntos de un plano cartesiano. Para ello, se determinan los incrementos en los ejes X y Y y la magnitud del vector resultante mediante el teorema de Pitágoras.</p>
         </section>
 
-        <section id="metodologia">
-    <h2>Metodología</h2>
 
-    <h3>1. Análisis del problema</h3>
-    <p>Se analizaron los planteamientos de los dos problemas para identificar sus objetivos, datos de entrada, operaciones y resultados esperados. En el problema financiero-lógico se identificaron las condiciones relacionadas con el estudiante y el equipo del catálogo educativo. En el problema geométrico-vectorial se determinaron las coordenadas de dos puntos para calcular sus diferencias y la distancia entre ellos.</p>
+<section id="metodologia">
+    <h2>Metodología de las 6D</h2>
 
-    <h3>2. Proceso de programación</h3>
-    <p>Se desarrollarán dos programas utilizando el lenguaje Java. Para el primer problema se utilizarán condiciones lógicas que permitan determinar el porcentaje de impuesto correspondiente: 0 %, 8 % o 16 %, según las condiciones del comprador y del producto. Para el segundo problema se realizarán operaciones matemáticas para calcular las diferencias en X y Y, y posteriormente la distancia entre los dos puntos mediante el teorema de Pitágoras.</p>
+    <p>Para desarrollar el proyecto integrador se utilizó la metodología de las 6D, que permite organizar el trabajo en seis etapas: descripción del problema, definición de la solución, diseño de la solución, desarrollo de la solución, depuración y pruebas, y documentación. Mediante estas etapas se organizaron las actividades necesarias para analizar, diseñar, programar y comprobar dos soluciones informáticas utilizando el lenguaje Java y la ejecución por consola.</p>
 
-    <h3>3. Proceso de pruebas</h3>
-    <p>Se realizarán diez pruebas manuales para cada programa. Primero se calcularán los resultados esperados y después se ejecutarán los programas para comparar los resultados obtenidos. Se probarán diferentes valores de entrada, incluyendo casos habituales y situaciones especiales, con el propósito de comprobar el funcionamiento de las soluciones y detectar posibles errores.</p>
+    <h3>1. Descripción del problema</h3>
 
-    <h3>4. Trabajo colaborativo</h3>
-    <p>El equipo organizará el proyecto mediante Git y GitHub. Cada integrante trabajará en una rama asignada, realizará los cambios correspondientes y los compartirá mediante un Pull Request dirigido a la rama principal (main). Otro integrante revisará cada solicitud antes de integrarla. Este procedimiento permitirá organizar las actividades, revisar el trabajo y mantener un registro de las contribuciones de cada participante.</p>
+    <p>En esta primera etapa se analizaron los planteamientos proporcionados para identificar las necesidades que debían resolverse mediante programación. Se determinaron los objetivos de cada problema, la información necesaria para realizar los cálculos y los resultados que debía mostrar cada programa.</p>
+
+    <p>El primer problema corresponde al módulo geométrico-vectorial, cuyo propósito es calcular los incrementos de posición en los ejes X y Y, así como la distancia existente entre dos puntos de un plano cartesiano. Para resolverlo, el usuario debe ingresar las coordenadas de un punto inicial y uno final.</p>
+
+    <p>El segundo problema corresponde al módulo financiero-lógico, que tiene como objetivo calcular el impuesto aplicable a la adquisición de un equipo informático. Para ello, se considera el precio base del producto y dos condiciones: si el comprador es estudiante acreditado y si el artículo pertenece al catálogo educativo. A partir de estas respuestas se determina la tasa correspondiente.</p>
+
+    <h3>2. Definición de la solución</h3>
+
+    <p>Después de identificar los problemas, se estableció la manera en que se resolvería cada uno, definiendo sus datos de entrada, procesos y resultados de salida. Se determinó que ambos programas funcionarían mediante la consola, permitiendo que el usuario introduzca los datos y consulte los resultados obtenidos.</p>
+
+    <p>Para el módulo geométrico se definieron como entradas las coordenadas x1, y1, x2 y y2. El programa debe calcular el incremento en X mediante la resta de las coordenadas correspondientes y realizar el mismo procedimiento para el incremento en Y. Posteriormente, se obtiene la distancia utilizando el teorema de Pitágoras, mediante la fórmula d = √(Δx² + Δy²).</p>
+
+    <p>Para el módulo financiero se estableció como entrada el precio base del equipo y dos respuestas lógicas: p, que representa si el comprador es estudiante acreditado, y q, que indica si el artículo pertenece al catálogo educativo. Se definieron tres posibles tasas académicas: 0 %, 8 % y 16 %. Finalmente, el programa calcula el monto del impuesto y lo suma al precio base para obtener el total a pagar.</p>
+
+    <h3>3. Diseño de la solución</h3>
+
+    <p>En esta etapa se organizaron los pasos que debía seguir cada programa antes de comenzar su codificación. Se elaboraron diagramas de flujo para representar gráficamente la secuencia de operaciones, las entradas de datos, los procesos y las decisiones que intervienen en cada solución.</p>
+
+    <p>En el módulo geométrico se diseñó un procedimiento que inicia con la captura de las coordenadas de los dos puntos. Después se calculan los incrementos en ambos ejes y se obtiene la distancia mediante la raíz cuadrada de la suma de los incrementos elevados al cuadrado. Por último, se muestran los resultados en la consola.</p>
+
+    <p>En el módulo financiero se diseñó un algoritmo basado en lógica proposicional. Se utilizaron las operaciones AND y XOR para evaluar las condiciones ingresadas. Cuando ambas condiciones son verdaderas se aplica una tasa del 0 %. Cuando solamente una de ellas es verdadera se aplica el 8 %. Cuando ambas son falsas se utiliza el 16 %. Con esta estructura se determinó el procedimiento para calcular el impuesto y el total final.</p>
+
+    <h3>4. Desarrollo de la solución</h3>
+
+    <p>Una vez definidos los algoritmos y diagramas de flujo, se realizó la programación de ambos módulos utilizando Java y el entorno de desarrollo NetBeans. Se implementaron programas de ejecución por consola, utilizando la clase Scanner para recibir los datos proporcionados por el usuario.</p>
+
+    <p>En el programa geométrico se declararon las variables necesarias para almacenar las coordenadas y los incrementos. Se utilizaron operaciones de resta para obtener las variaciones en los ejes X y Y, así como las funciones Math.pow y Math.sqrt para calcular la distancia. Los resultados se presentan mediante instrucciones de salida con formato de dos decimales.</p>
+
+    <p>En el programa financiero se capturó el precio base y las respuestas correspondientes a las proposiciones p y q. Estas respuestas se transformaron en valores booleanos para evaluar las condiciones mediante estructuras if, else if y else. Posteriormente, se calcularon el monto del impuesto y el total a pagar, mostrando los resultados en la consola.</p>
+
+    <p>Durante esta etapa también se organizaron los archivos fuente de cada problema dentro de la estructura del repositorio del proyecto, con el propósito de mantener separados los dos módulos y facilitar su revisión.</p>
+
+    <h3>5. Depuración y pruebas</h3>
+
+    <p>En esta etapa se realizaron pruebas para comprobar que los programas ejecutaran correctamente los procedimientos establecidos durante el diseño. Se prepararon diez casos de prueba para cada módulo, considerando diferentes valores de entrada y situaciones que permitieran revisar el comportamiento de las operaciones matemáticas y las condiciones lógicas.</p>
+
+    <p>Para el módulo geométrico se probaron diferentes coordenadas, incluyendo valores positivos, negativos, decimales, puntos iguales y desplazamientos horizontales y verticales. En cada caso se calcularon manualmente los incrementos y la distancia esperada, para después comparar esos resultados con los mostrados por el programa.</p>
+
+    <p>Para el módulo financiero se probaron diferentes precios y combinaciones de respuestas verdaderas y falsas. Se verificó que las condiciones lógicas seleccionaran correctamente las tasas del 0 %, 8 % y 16 %, así como que el monto del impuesto y el total final coincidieran con los cálculos realizados manualmente.</p>
+
+    <p>De acuerdo con los resultados registrados en la presentación, nueve de los diez casos de prueba de cada módulo coincidieron con los resultados esperados. Se identificaron diferencias en algunos casos relacionadas con la precisión de los tipos de datos numéricos utilizados. Estas pruebas permitieron reconocer el comportamiento de los programas y las limitaciones que pueden presentarse durante los cálculos.</p>
+
+    <h3>6. Documentación</h3>
+
+    <p>En la última etapa se reunió y organizó la información generada durante el desarrollo del proyecto. Se integraron los planteamientos de los problemas, la explicación de las soluciones, los diagramas de flujo, los códigos fuente y los casos de prueba con sus respectivos resultados.</p>
+
+    <p>También se contempló la elaboración de dos documentos complementarios: el manual de usuario, orientado a explicar cómo ejecutar los programas por consola, ingresar los datos y comprender los resultados; y el manual de programador, enfocado en describir la estructura del código, las variables, los métodos, las operaciones y los algoritmos utilizados.</p>
+
+    <p>Finalmente, se organizó el repositorio en GitHub para mantener los archivos del proyecto y facilitar su consulta. También se realizó la publicación de la página web mediante GitHub Pages, permitiendo presentar la información general, los integrantes, los planteamientos y los resultados del proyecto.</p>
 </section>
+
 
     <article>
         <h3>Diego Antonio Pérez Cerón</h3>
